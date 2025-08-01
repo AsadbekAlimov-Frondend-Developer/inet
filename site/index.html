@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inet+ - Управляй репутацией своего бизнеса</title>
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+
+</head>
+
+<body>
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-btn" onclick="toggleMobileMenu()">&times;</button>
+        <a href="#" onclick="toggleMobileMenu()">КОНТАКТЫ</a>
+        <a href="#" onclick="toggleMobileMenu()">ЦЕНЫ И УСЛУГИ</a>
+        <a href="#" onclick="toggleMobileMenu()">F.A.Q</a>
+    </div>
+
+    <header class="w-full py-8 px-6 lg:px-8 relative z-10">
+        <nav class="flex justify-between items-center max-w-7xl mx-auto">
+            <!-- Logo -->
+            <div class="flex items-center " style="user-select: none;">
+                <span class="text-white text-3xl lg:text-4xl font-bold" style="font-size: 50px;">inet</span>
+                <span class="text-green-400 text-3xl lg:text-4xl font-bold" style="font-size: 50px;">+</span>
+            </div>
+
+            <div class="desktop-nav hidden lg:flex space-x-16">
+                <a href="#" class="nav-link" style="color: #ffffff;">КОНТАКТЫ</a>
+                <a href="#" class="nav-link" style="color: #ffffff;
+">ЦЕНЫ И УСЛУГИ</a>
+                <a href="#" class="nav-link" style="color: #ffffff;
+">F.A.Q</a>
+            </div>
+
+            <div class="hamburger lg:hidden" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="min-h-screen flex items-center justify-center  px-4 py-12">
+        <div class="max-w-7xl w-full grid grid-cols-1 xl:grid-cols-2 items-center gap-12">
+            <div class="left-slide text-white text-center xl:text-left">
+                <!-- Title -->
+                <h1 class="main-title text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-8">
+                    УПРАВЛЯЙ РЕПУТАЦИЕЙ <br>
+                    <span class="text-[#70ffc4]">СВОЕГО БИЗНЕСА</span> <span class="text-white">С
+                        НАМИ</span>
+                </h1>
+                <!-- Form -->
+                <div class="bg-white rounded-2xl p-6 sm:p-8 mx-auto xl:mx-0 shadow-xl">
+                    <form class="space-y-4 text-left">
+
+                        <label class="form_name block text-gray-800 text-sm mb-1">Связь с нами</label>
+                        <input style="color: #696969 !important;border-radius: 10px;" type="text"
+                            placeholder="Укажите ваши контакты для того чтобы мы могли с вами связаться"
+                            class="form_name_input w-full border border-gray-400 px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#00FFA3]"
+                            required>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-gray-800 text-sm mb-1">Количество</label>
+                                <input style="color: #696969 !important;border-radius: 10px;width: 70%;" type="text"
+                                    placeholder="Сколько штук?"
+                                    class="form_name_input border border-gray-400 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#00FFA3]"
+                                    required>
+                            </div>
+                            <div class="platform-margin">
+                                <label class="block text-gray-800 text-sm mb-1">Платформа</label>
+                                <select style="border-radius: 10px;"
+                                    class="w-full border border-gray-400 px-2 py-3 text-[11px] text-[#696969] focus:outline-none focus:ring-2 focus:ring-[#00FFA3]"
+                                    required>
+                                    <option value="">На какую платформу хотите заказать отзывы?</option>
+                                    <option>Google</option>
+                                    <option>Яндекс</option>
+                                    <option>2ГИС</option>
+                                    <option>TripAdvisor</option>
+                                    <option>Booking.com</option>
+                                    <option>Другое</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Comment -->
+                        <div>
+                            <label class="block text-gray-800 text-sm mb-1">Комментарий к заказу</label>
+                            <input style="color: #696969 !important;border-radius: 10px;" type="text"
+                                placeholder="Опишите ваши пожелания или задайте вопросы"
+                                class="form_name_input w-full border border-gray-400 rounded px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#00FFA3]">
+                        </div>
+
+                        <!-- Button -->
+                        <div class="flex justify-center pt-2">
+                            <button style="font-size: x-large;" type="submit"
+                                class="bg-[#292929] text-white text-sm font-semibold px-6 py-2 rounded-xl shadow hover:bg-gray-900 transition uppercase">
+                                <span style="transform: scaleX(3) !important;">ЗАКАЗАТЬ</span>
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+            <div class="flex justify-center xl:justify-end right-slide">
+                <img src="assets/images/логотип.png" style="width: 450px;" alt="">
+            </div>
+
+        </div>
+    </main>
+
+    <section class="question">
+        <div class="overlay-bg"></div>
+        <div class="container">
+            <div class="main-text">
+                <h1 style="color: #292929; font-weight: bold !important; text-align: center;">
+                    ПОЧЕМУ МЫ?
+                </h1>
+            </div>
+            <div class="card">
+                <div class="left-side">
+                    <img src="assets/images/блокнот.png" alt="Notebook and Pencil">
+                </div>
+                <ul class="features">
+                    <li class="question_list">ГАРАНТИЯ НА КАЖДЫЙ ОТЗЫВ</li>
+                    <li class="question_list">ОТЗЫВЫ ПИШУТ ТОЛЬКО РЕАЛЬНЫЕ ЛЮДИ</li>
+                    <li class="question_list">СОБЛЮДАЕМ ВСЕ АЛГОРИТМЫ ПЛОЩАДОК</li>
+                    <li class="question_list">РАБОТАЕМ «В БЕЛУЮ»</li>
+                    <li class="question_list">ВСЕГДА ВКУРСЕ АКТУАЛЬНЫХ ИЗМЕНЕНИЙ</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!--  -->
+    <section class="prices">
+        <div class="container max-w-7xl mx-auto px-6 py-12">
+            <!-- Header -->
+            <div class="text-center mb-16">
+                <h1 style="font-size: 50px;font-weight: bold !important;"
+                    class="text-4xl md:text-6xl font-black text-gray-900 tracking-tight">
+                    ЦЕНЫ И УСЛУГИ
+                </h1>
+            </div>
+
+            <div class="content-container max-w-7xl mx-auto">
+
+                <div class="space-y-6">
+                    <div class="item1 flex items-center gap-12">
+                        <div class="service-card rounded-3xl p-8 text-white shadow-2xl">
+                            <h2 class="text-3xl font-bold mb-3">НАКРУТКА ОТЗЫВОВ</h2>
+                            <p style="font-weight: 300 !important;font-family: 'Montserrat' !important;"
+                                class="text-[#adadad] text-base mb-8 leading-relaxed">
+                                Пишем убедительные отзывы для<br>
+                                продвижения вашего бизнеса
+                            </p>
+                            <div class="flex items-baseline gap-2 justify-end ">
+                                <span class="text-white text-xl">от</span>
+                                <span class="text-6xl font-bold text-[#70ffc3]">280</span>
+                                <span class="text-white text-xl font-medium">РУБЛЕЙ</span>
+                            </div>
+                        </div>
+
+                        <div class="service-card rounded-3xl p-8 text-white shadow-2xl">
+                            <h2 class="text-3xl font-bold mb-3">НАКРУТКА ПФ</h2>
+                            <p style="font-weight: 300 !important;font-family: 'Montserrat' !important;"
+                                class="text-[#adadad] text-base mb-8 leading-relaxed">
+                                Продвинем ваши объявления<br>
+                                в топ поисковой выдачи
+                            </p>
+                            <div class="flex items-baseline gap-2  justify-end ">
+                                <span class="text-white text-xl">от</span>
+                                <span class="text-6xl font-bold text-[#70ffc4]">7</span>
+                                <span class="text-white text-xl font-medium">РУБЛЕЙ</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="main_service-card_top">
+                        <div style="margin-top: 50px;"
+                            class="service-card_top rounded-3xl p-6 text-white shadow-2xl cursor-pointer transition-all duration-300">
+                            <div class="flex items-center justify-between">
+                                <h2 class="text-3xl font-bold" style="z-index: 10;">КАТАЛОГ ПЛОЩАДОК</h2>
+                                <img src="assets/images/top.png" style="z-index: 10;" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!--  -->
+    <section class="bg-[#70ffc3] text-center py-6 px-4">
+        <h1 style="font-weight: 700 !important;color: #000000;"
+            class="text-[20px] sm:text-[24px] md:text-[28px] lg:text-[32px] xl:text-[26px] leading-tight">
+            ЖИВЫЕ ОТЗЫВЫ, КОТОРЫЕ УБЕЖДАЮТ И ПРОДАЮТ
+        </h1>
+    </section>
+    <!--  -->
+    <section class="bg-[#f1f1f1] pt-12 about_questions">
+        <div class="max-w-6xl mx-auto ">
+            <div class="bg-[#2b2b2b] rounded-3xl p-10 shadow-xl main-container ">
+                <div class="scroll-container overflow-x-auto pb-4">
+                    <div class="flex space-x-4 min-w-max">
+                        <div class="card relative">
+                            <div style="border-radius: 25px;"
+                                class="bg-[#f1f1f1] p-6 shadow-lg relative overflow-hidden card-content">
+                                <div
+                                    class="absolute right-0 top-0 bottom-0 w-12 bg-[#70ffc3] flex items-center justify-center">
+                                    <span class="green-label font-bold text-xl tracking-wider">ЗАКАЗАТЬ</span>
+                                </div>
+
+                                <div class="pr-14">
+                                    <div class="flex items-center space-x-3 mb-4 card-header">
+                                        <div
+                                            class="w-8 h-8 bg-gradient-to-r from-green-400 to-blue-500 rounded-full flex items-center justify-center">
+                                            <img src="assets/images/avito.png" alt="">
+                                        </div>
+                                        <h2 class="text-2xl font-bold text-gray-900">АВИТО</h2>
+                                    </div>
+
+                                    <!-- Info sections -->
+                                    <div class="space-y-3 text-sm card-info">
+                                        <div class="flex gap-[80px]">
+                                            <span class="text-[#878787]">Количество</span>
+                                            <span class="text-[#878787]">Ваше объявление</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2"
+                                                style="width: 38%;">Сколько
+                                                штук?</span>
+                                            <span style="width: 58%;"
+                                                class="text-[#b5b5b5]  bg-[#ffffff] rounded-xl p-2 ">Вставьте
+                                                ссылку</span>
+                                        </div>
+                                        <div class="mt-4">
+                                            <span class="text-[#878787] font-medium">Связать с нами</span>
+                                        </div>
+                                        <div class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2">
+                                            <span>Укажите вашу почту, либо Telegram, либо WhatsApp</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- YANDEX MAPS Card -->
+                        <div class="card relative">
+                            <div style="border-radius: 25px;"
+                                class="bg-[#f1f1f1] p-6 shadow-lg relative overflow-hidden card-content">
+                                <div
+                                    class="absolute right-0 top-0 bottom-0 w-12 bg-[#70ffc3] flex items-center justify-center">
+                                    <span class="green-label font-bold text-xl tracking-wider">ЗАКАЗАТЬ</span>
+                                </div>
+
+                                <!-- Content -->
+                                <div class="pr-14">
+                                    <!-- Header with logo -->
+                                    <div class="flex items-center space-x-3 mb-4 card-header">
+                                        <div class="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center">
+                                            <img src="assets/images/yandex.png" alt="">
+                                        </div>
+                                        <h2 class="text-2xl font-bold text-gray-900">ЯНДЕКС КАРТЫ</h2>
+                                    </div>
+
+                                    <!-- Info sections -->
+                                    <div class="space-y-3 text-sm card-info">
+                                        <div class="flex gap-[80px]">
+                                            <span class="text-[#878787]">Количество</span>
+                                            <span class="text-[#878787]">Ваше объявление</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2"
+                                                style="width: 38%;">Сколько
+                                                штук?</span>
+                                            <span style="width: 58%;"
+                                                class="text-[#b5b5b5]  bg-[#ffffff] rounded-xl p-2 ">Вставьте
+                                                ссылку</span>
+                                        </div>
+                                        <div class="mt-4">
+                                            <span class="text-[#878787] font-medium">Связать с нами</span>
+                                        </div>
+                                        <div class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2">
+                                            <span>Укажите вашу почту, либо Telegram, либо WhatsApp</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card relative">
+                            <div style="border-radius: 25px;"
+                                class="bg-[#f1f1f1] p-6 shadow-lg relative overflow-hidden card-content">
+                                <div
+                                    class="absolute right-0 top-0 bottom-0 w-12 bg-[#70ffc3] flex items-center justify-center">
+                                    <span class="green-label font-bold text-xl tracking-wider">ЗАКАЗАТЬ</span>
+                                </div>
+
+                                <div class="pr-14">
+                                    <div class="flex items-center space-x-3 mb-4 card-header">
+                                        <div
+                                            class="w-8 h-8 bg-gradient-to-r from-green-500 to-orange-400 rounded-full flex items-center justify-center">
+                                            <img src="assets/images/2gis.png" alt="">
+                                        </div>
+                                        <h2 class="text-xl font-bold text-gray-900">2ГИС</h2>
+                                    </div>
+
+                                    <!-- Info sections -->
+                                    <div class="space-y-3 text-sm card-info">
+                                        <div class="flex gap-[80px]">
+                                            <span class="text-[#878787]">Количество</span>
+                                            <span class="text-[#878787]">Ваше объявление</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2"
+                                                style="width: 38%;">Сколько
+                                                штук?</span>
+                                            <span style="width: 58%;"
+                                                class="text-[#b5b5b5]  bg-[#ffffff] rounded-xl p-2 ">Вставьте
+                                                ссылку</span>
+                                        </div>
+                                        <div class="mt-4">
+                                            <span class="text-[#878787] font-medium">Связать с нами</span>
+                                        </div>
+                                        <div class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2">
+                                            <span>Укажите вашу почту, либо Telegram, либо WhatsApp</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card relative">
+                            <div style="border-radius: 25px;"
+                                class="bg-[#f1f1f1] p-6 shadow-lg relative overflow-hidden card-content">
+                                <div
+                                    class="absolute right-0 top-0 bottom-0 w-12 bg-[#70ffc3] flex items-center justify-center">
+                                    <span class="green-label font-bold text-xl tracking-wider">ЗАКАЗАТЬ</span>
+                                </div>
+
+                                <!-- Content -->
+                                <div class="pr-14">
+                                    <div class="flex items-center space-x-3 mb-4 card-header">
+                                        <div
+                                            class="w-8 h-8 bg-gradient-to-r from-green-500 to-orange-400 rounded-full flex items-center justify-center">
+                                            <img src="assets/images/2gis.png" alt="">
+
+                                        </div>
+                                        <h2 class="text-2xl font-bold text-gray-900">2ГИС</h2>
+                                    </div>
+
+                                    <!-- Info sections -->
+                                    <div class="space-y-3 text-sm card-info">
+                                        <div class="flex gap-[80px]">
+                                            <span class="text-[#878787]">Количество</span>
+                                            <span class="text-[#878787]">Ваше объявление</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2"
+                                                style="width: 38%;">Сколько
+                                                штук?</span>
+                                            <span style="width: 58%;"
+                                                class="text-[#b5b5b5]  bg-[#ffffff] rounded-xl p-2 ">Вставьте
+                                                ссылку</span>
+                                        </div>
+                                        <div class="mt-4">
+                                            <span class="text-[#878787] font-medium">Связать с нами</span>
+                                        </div>
+                                        <div class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2">
+                                            <span>Укажите вашу почту, либо Telegram, либо WhatsApp</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card relative">
+                            <div style="border-radius: 25px;"
+                                class="bg-[#f1f1f1] p-6 shadow-lg relative overflow-hidden card-content">
+                                <!-- Green side label -->
+                                <div
+                                    class="absolute right-0 top-0 bottom-0 w-12 bg-[#70ffc3] flex items-center justify-center">
+                                    <span class="green-label font-bold text-xl tracking-wider">ЗАКАЗАТЬ</span>
+                                </div>
+
+                                <!-- Content -->
+                                <div class="pr-14">
+                                    <!-- Header with logo -->
+                                    <div class="flex items-center space-x-3 mb-4 card-header">
+                                        <div
+                                            class="w-8 h-8 bg-gradient-to-r from-green-500 to-orange-400 rounded-full flex items-center justify-center">
+                                            <img src="assets/images/2gis.png" alt="">
+
+                                        </div>
+                                        <h2 class="text-2xl font-bold text-gray-900">2ГИС</h2>
+                                    </div>
+
+                                    <!-- Info sections -->
+                                    <div class="space-y-3 text-sm card-info">
+                                        <div class="flex gap-[80px]">
+                                            <span class="text-[#878787]">Количество</span>
+                                            <span class="text-[#878787]">Ваше объявление</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2"
+                                                style="width: 38%;">Сколько
+                                                штук?</span>
+                                            <span style="width: 58%;"
+                                                class="text-[#b5b5b5]  bg-[#ffffff] rounded-xl p-2 ">Вставьте
+                                                ссылку</span>
+                                        </div>
+                                        <div class="mt-4">
+                                            <span class="text-[#878787] font-medium">Связать с нами</span>
+                                        </div>
+                                        <div class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2">
+                                            <span>Укажите вашу почту, либо Telegram, либо WhatsApp</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card relative">
+                            <div style="border-radius: 25px;"
+                                class="bg-[#f1f1f1] p-6 shadow-lg relative overflow-hidden card-content">
+                                <!-- Green side label -->
+                                <div
+                                    class="absolute right-0 top-0 bottom-0 w-12 bg-[#70ffc3] flex items-center justify-center">
+                                    <span class="green-label font-bold text-xl tracking-wider">ЗАКАЗАТЬ</span>
+                                </div>
+
+                                <!-- Content -->
+                                <div class="pr-14">
+                                    <!-- Header with logo -->
+                                    <div class="flex items-center space-x-3 mb-4 card-header">
+                                        <div
+                                            class="w-8 h-8 bg-gradient-to-r from-green-500 to-orange-400 rounded-full flex items-center justify-center">
+                                            <img src="assets/images/2gis.png" alt="">
+
+                                        </div>
+                                        <h2 class="text-2xl font-bold text-gray-900">2ГИС</h2>
+                                    </div>
+
+                                    <!-- Info sections -->
+                                    <div class="space-y-3 text-sm card-info">
+                                        <div class="flex gap-[80px]">
+                                            <span class="text-[#878787]">Количество</span>
+                                            <span class="text-[#878787]">Ваше объявление</span>
+                                        </div>
+                                        <div class="flex justify-between">
+                                            <span class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2"
+                                                style="width: 38%;">Сколько
+                                                штук?</span>
+                                            <span style="width: 58%;"
+                                                class="text-[#b5b5b5]  bg-[#ffffff] rounded-xl p-2 ">Вставьте
+                                                ссылку</span>
+                                        </div>
+                                        <div class="mt-4">
+                                            <span class="text-[#878787] font-medium">Связать с нами</span>
+                                        </div>
+                                        <div class="text-[#b5b5b5] bg-[#ffffff] rounded-xl p-2">
+                                            <span>Укажите вашу почту, либо Telegram, либо WhatsApp</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom section -->
+            <div class="mt-6 flex items-center justify-between rounded-xl p-4 ml-8 bottom-section">
+                <div class="text-gray-600 bottom-text about_questions_text">
+                    <h4 class="text-[25px] text-[#b5b7b6]">Нужны отзывы на других площадках?</h4>
+                    <h4 class="text-[25px] text-[#b5b7b6]">Задай вопрос в переписке с нашим менеджером!</h4>
+                </div>
+                <div>
+                    <button
+                        class="about_questions_btn bg-[#b5b5b5] text-white px-6 py-2 rounded-lg flex items-center space-x-2 transition-colors bottom-button">
+                        <h1 class="font-medium text-2xl">НАПИСАТЬ |</h1>
+                        <img src="assets/images/Telegram, Negative.png" width="40" alt="">
+                        <span class="text-2xl">@PRIMER</span>
+                    </button>
+                </div>
+            </div><br><br>
+        </div>
+    </section>
+    <!--  -->
+    <div class="main_bg">
+        <section class="wrapper">
+            <div class="background-text"><span>КАК МЫ</span><span> РАБОТАЕМ?</span></div>
+
+            <div class="container">
+                <div class="image-section">
+                    <img style="width: 370px;margin-top: 50px;" src="assets/images/телефон.png"
+                        alt="Заказ на телефоне" />
+                </div>
+
+                <div class="steps-section">
+
+                    <h2 class="wrapper_main-text"
+                        style="margin-bottom: 50px;color: white;font-size: 40px; transform: scaleY(1.6);font-weight: 700;">
+                        <span class="text-[#70ffc3] font-bold"
+                            style="font-size: 50px;padding-right: 5px;transform: scale(0) !important;">4 </span>
+                        ПРОСТЫХ ШАГА
+                    </h2>
+
+                    <div style="margin-left: 30px;">
+                        <div class="step step1">
+                            <h3 style="font-weight: 900 ;">Формируем ваш заказ</h3>
+                            <p>Утверждаем количество, площадку, текст и фото (при наличии), а также сроки выполнения</p>
+                        </div>
+
+                        <div class="step step2">
+                            <h3 style="font-weight: 900;">Оплата заказа</h3>
+                            <p>Прозрачные и удобные способы оплаты для юридических и физических лиц</p>
+                        </div>
+
+                        <div class="step step3">
+                            <h3 style="font-weight: 900;">Публикация отзывов</h3>
+                            <p>Отзывы пишут реальные люди с учетом ваших пожеланий – пол, текст или фото (при наличии)
+                            </p>
+                        </div>
+
+                        <div class="step step4">
+                            <h3 style="font-weight: 900;">Заказ готов к сдаче</h3>
+                            <p>После того, как все отзывы будут написаны, наш менеджер обязательно свяжется с вами,
+                                предоставит отчет о
+                                проделанной работе</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--  -->
+        <section class="faq-section">
+            <h2 class="faq-title">ЧАСТО СПРАШИВАЮТ</h2>
+
+            <div class="faq-container max-w-6xl mx-auto">
+                <div class="faq-left">
+                    <div class="item1 item">
+                        <button class="faq-btn" style="font-weight: 900;font-size: 20px;">С каких аккаунтов публикуют
+                            отзывы?</button>
+                        <p class="faq-answer ">
+                            Мы оперативно подготовим новую партию отзывов и повторно отправляем на проверку.
+                            После трех неудачных попыток <b>вы сами решаете</b>, как поступить дальше:
+                            продолжать публикацию, сменить площадку или вернуть деньги
+                        </p>
+                    </div>
+                    <div class="item2 item">
+                        <button class="faq-btn" style="font-weight: 900;font-size: 20px;">
+                            <span>Можно заказать отзывы с
+                                фото?</span>
+                        </button>
+                        <p class="faq-answer ">
+                            Мы оперативно подготовим новую партию отзывов и повторно отправляем на проверку.
+                            После трех неудачных попыток <b>вы сами решаете</b>, как поступить дальше:
+                            продолжать публикацию, сменить площадку или вернуть деньги
+                        </p>
+                    </div>
+                    <div class="item3 item">
+                        <button class="faq-btn" style="font-weight: 900;font-size: 20px;">
+                            <span>Сколько длится модерация
+                                отзывов?</span>
+                        </button>
+                        <p class="faq-answer ">
+                            Мы оперативно подготовим новую партию отзывов и повторно отправляем на проверку.
+                            После трех неудачных попыток <b>вы сами решаете</b>, как поступить дальше:
+                            продолжать публикацию, сменить площадку или вернуть деньги
+                        </p>
+                    </div>
+
+                    <div class="item4 active item">
+                        <button class="faq-btn active" style="font-weight: 900;font-size: 18px;">
+                            <span>ЧТО БУДЕТ, ЕСЛИ ОТЗЫВ НЕ ПРОЙДЕТ МОДЕРАЦИЮ?</span>
+                        </button>
+                        <p class="faq-answer active ">
+                            Мы оперативно подготовим новую партию отзывов и повторно отправляем на проверку.
+                            После трех неудачных попыток <b>вы сами решаете</b>, как поступить дальше:
+                            продолжать публикацию, сменить площадку или вернуть деньги
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-right">
+                    <div class="bell-wrapper">
+                        <img src="assets/images/колокол.png" alt="bell">
+                    </div>
+                    <div class="contact-box">
+                        <p style="font-weight: 500 !important;color: #b5b5b5;">Задать вопрос напрямую нам:</p>
+                        <a href="#" class="tg-link"
+                            style="padding: 10px 70px;font-size: 30px;background-color: #70ffc3;">@PRIMER</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!--  -->
+    <div class="footer_bg" style="  background: linear-gradient(#000000);">
+        <footer class="footer p-12">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3 style="color: #f1f1f1;
+font-weight: bold !important;text-transform: capitalize;letter-spacing: -1px;">СПОСОБЫ ОПЛАТЫ</h3>
+                    <div class="payment-icons">
+                        <img src="assets/images/сбп.png" alt="gpay">
+                        <img src="assets/images/биткоин.png" alt="btc">
+                        <img src="assets/images/тезер.png" alt="tether">
+                        <img src="assets/images/эфир.png" alt="eth">
+                    </div>
+                    <div class="payment-icons">
+                        <img src="assets/images/карта1.png" style="width: 58px;" alt="card_ru">
+                        <img src="assets/images/карта2.png" style="width: 58px;" alt="card_kz">
+                    </div>
+                    <p class="text-[#545454] " style="font-weight: bold;
+font-family: 'Bebas Neue';">И ДРУГИЕ...</p>
+                </div>
+                <div class="footer-col">
+                    <h3 style="color: #f1f1f1;font-weight: bold;
+text-align: center;letter-spacing: -1px;"> ИНФОРМАЦИЯ</h3>
+                    <ul class="info-links">
+                        <li><a href="#" class="text-[#f1f1f1]">Политика конфиденциальности</a></li>
+                        <li><a href="#" class="text-[#f1f1f1]">Полезные статьи</a></li>
+                        <li><a href="#" class="text-[#f1f1f1]">Наши отзывы</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 style="color: #f1f1f1;
+font-weight: bold;letter-spacing: -2px;">НАШИ КОНТАКТЫ</h3>
+                    <div class="social-icons">
+                        <img src="assets/images/VK, Negative.png" style="border-radius: 10px;" alt="vk">
+                        <img src="assets/images/Telegram, Negative.png" alt="telegram" style="border-radius: 20px;">
+                        <img src="assets/images/WhatsApp, Negative.png" alt="whatsapp" style="border-radius: 17px;">
+                        <img src="assets/images/Instagram, Negative.png" alt="instagram" style="border-radius: 10px;">
+                    </div>
+                    <a href="#" class="support-btn">НАПИСАТЬ В ПОДДЕРЖКУ</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('active');
+        }
+        //
+        const faq = document.querySelectorAll('.faq-left .item');
+        const faqButtons = document.querySelectorAll('.faq-btn');
+        const faqAnswers = document.querySelectorAll('.faq-answer');
+
+        faqButtons.forEach((button, index) => {
+            button.addEventListener('click', () => {
+                faqAnswers[index].classList.toggle('active');
+                faq[index].classList.toggle('active', faqAnswers[index].classList.contains('active'));
+                faqButtons[index].classList.toggle('active')
+            });
+        }); 
+    </script>
+
+</body>
+
+</html>
